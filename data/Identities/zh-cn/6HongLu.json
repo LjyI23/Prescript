@@ -1,0 +1,130 @@
+[
+  {
+    "id": 60000,
+    "name": "foo",
+    "rank": 0,
+    "ZTHWA": "bar",
+    "status": "Locked",
+    "tags": []
+  },
+  {
+    "id": 60001,
+    "name": "鸿璐LCB罪人",
+    "rank": 1,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  },
+  {
+    "id": 60002,
+    "name": "鸿璐黑云会若众",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黑云会"]
+  },
+  {
+    "id": 60003,
+    "name": "鸿璐六协会南部5科",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["六协会"]
+  },
+  {
+    "id": 60004,
+    "name": "鸿璐W公司2级清扫人员",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["W公司"]
+  },
+  {
+    "id": 60005,
+    "name": "鸿璐吊钩事务所收尾人",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["吊钩事务所", "瓦尔普吉斯之夜"]
+  },
+  {
+    "id": 60006,
+    "name": "鸿璐猎牙事务所收尾人",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["猎牙事务所"]
+  },
+  {
+    "id": 60007,
+    "name": "鸿璐豆豆帮帮主",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["豆豆帮"]
+  },
+  {
+    "id": 60008,
+    "name": "鸿璐K公司3级摘除人员",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["K公司"]
+  },
+  {
+    "id": 60009,
+    "name": "鸿璐Dieci协会南部4科",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["十协会"]
+  },
+  {
+    "id": 60010,
+    "name": "鸿璐20区圣愚",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["圣愚"]
+  },
+  {
+    "id": 60011,
+    "name": "鸿璐句点事务所代表",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["句点事务所", "瓦尔普吉斯之夜"]
+  },
+  {
+    "id": 60012,
+    "name": "鸿璐R公司第四集团军驯鹿队",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["R公司"]
+  },
+  {
+    "id": 60013,
+    "name": "鸿璐鸿园的君主",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["鸿园", "黑兽"]
+  },
+  {
+    "id": 60014,
+    "name": "鸿璐蜘蛛巢环指父辈",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["环指", "蜘蛛巢"]
+  },
+  {
+    "id": 60015,
+    "name": "鸿璐S公司推奴人",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["S公司"]
+  }
+]

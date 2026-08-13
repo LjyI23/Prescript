@@ -1,0 +1,138 @@
+[
+  {
+    "id": 90000,
+    "name": "foo",
+    "rank": 0,
+    "ZTHWA": "bar",
+    "status": "Locked",
+    "tags": []
+  },
+  {
+    "id": 90001,
+    "name": "罗佳LCB罪人",
+    "rank": 1,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  },
+  {
+    "id": 90002,
+    "name": "罗佳LCCB系长",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  },
+  {
+    "id": 90003,
+    "name": "罗佳N公司中锤",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["N公司"]
+  },
+  {
+    "id": 90004,
+    "name": "罗佳Zwei协会南部5科",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["二协会"]
+  },
+  {
+    "id": 90005,
+    "name": "罗佳T公司2级征收人员",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["T公司"]
+  },
+  {
+    "id": 90006,
+    "name": "罗佳黑云会若众",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黑云会"]
+  },
+  {
+    "id": 90007,
+    "name": "罗佳玫瑰扳手工坊代表",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["玫瑰扳手工坊"]
+  },
+  {
+    "id": 90008,
+    "name": "罗佳Dieci协会南部4科",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["十协会"]
+  },
+  {
+    "id": 90009,
+    "name": "罗佳六协会南部4科科长",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["六协会"]
+  },
+  {
+    "id": 90010,
+    "name": "罗佳Девять协会北部3科",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["九协会"]
+  },
+  {
+    "id": 90011,
+    "name": "罗佳拉·曼却领公主",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["拉·曼却领"]
+  },
+  {
+    "id": 90012,
+    "name": "罗佳黑兽-巳",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黑兽", "鸿园"]
+  },
+  {
+    "id": 90013,
+    "name": "罗佳脑叶公司E.G.O::泪锋之剑",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["脑叶公司", "瓦尔普吉斯之夜"]
+  },
+  {
+    "id": 90014,
+    "name": "罗佳R公司第四集团军驯鹿队",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["R公司"]
+  },
+  {
+    "id": 90015,
+    "name": "罗佳环指野兽派讲解员",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["环指"]
+  },
+  {
+    "id": 90016,
+    "name": "罗佳蜘蛛巢拇指父辈",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["拇指", "蜘蛛巢"]
+  }
+]

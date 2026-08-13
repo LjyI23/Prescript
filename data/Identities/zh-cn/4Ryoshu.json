@@ -1,0 +1,130 @@
+[
+  {
+    "id": 40000,
+    "name": "foo",
+    "rank": 0,
+    "ZTHWA": "bar",
+    "status": "Locked",
+    "tags": []
+  },
+  {
+    "id": 40001,
+    "name": "良秀LCB罪人",
+    "rank": 1,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  },
+  {
+    "id": 40002,
+    "name": "良秀Seven协会南部6科",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["七协会"]
+  },
+  {
+    "id": 40003,
+    "name": "良秀LCCB系长",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  },
+  {
+    "id": 40004,
+    "name": "良秀六协会南部4科",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["六协会"]
+  },
+  {
+    "id": 40005,
+    "name": "良秀20区圣愚",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["圣愚"]
+  },
+  {
+    "id": 40006,
+    "name": "良秀黑云会若众",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黑云会"]
+  },
+  {
+    "id": 40007,
+    "name": "良秀良·派厨师长",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["良·派"]
+  },
+  {
+    "id": 40008,
+    "name": "良秀W公司3级清扫人员",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["W公司"]
+  },
+  {
+    "id": 40009,
+    "name": "良秀埃德加家族首席管家",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["呼啸山庄"]
+  },
+  {
+    "id": 40010,
+    "name": "良秀脑叶公司E.G.O::赤瞳·忏悔",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["脑叶公司", "瓦尔普吉斯之夜"]
+  },
+  {
+    "id": 40011,
+    "name": "良秀黑兽-卯",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黑兽", "鸿园"]
+  },
+  {
+    "id": 40012,
+    "name": "良秀N公司E.G.O::轻蔑，敬畏",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["N公司"]
+  },
+  {
+    "id": 40013,
+    "name": "良秀鸿园的流浪武者",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["鸿园"]
+  },
+  {
+    "id": 40014,
+    "name": "良秀脑叶公司E.G.O::余香·孤独",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["脑叶公司", "瓦尔普吉斯之夜"]
+  },
+  {
+    "id": 40015,
+    "name": "良秀蜘蛛巢之刃",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["小指", "蜘蛛巢"]
+  }
+]

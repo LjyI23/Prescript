@@ -1,0 +1,130 @@
+[
+  {
+    "id": 120000,
+    "name": "foo",
+    "rank": 0,
+    "ZTHWA": "bar",
+    "status": "Locked",
+    "tags": []
+  },
+  {
+    "id": 120001,
+    "name": "奥提斯LCB罪人",
+    "rank": 1,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  },
+  {
+    "id": 120002,
+    "name": "奥提斯剑契组杀手",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["剑契组"]
+  },
+  {
+    "id": 120003,
+    "name": "奥提斯G公司部长",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["G公司"]
+  },
+  {
+    "id": 120004,
+    "name": "奥提斯Cinq协会南部4科",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["五协会"]
+  },
+  {
+    "id": 120005,
+    "name": "奥提斯环指点彩派学徒",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["环指"]
+  },
+  {
+    "id": 120006,
+    "name": "奥提斯Seven协会南部6科科长",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["七协会"]
+  },
+  {
+    "id": 120007,
+    "name": "奥提斯臼齿事务所收尾人",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["臼齿事务所"]
+  },
+  {
+    "id": 120008,
+    "name": "奥提斯脑叶公司E.G.O::魔弹",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["脑叶公司", "瓦尔普吉斯之夜"]
+  },
+  {
+    "id": 120009,
+    "name": "奥提斯呼啸山庄首席管家",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["呼啸山庄"]
+  },
+  {
+    "id": 120010,
+    "name": "奥提斯W公司3级清扫组长",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["W公司"]
+  },
+  {
+    "id": 120011,
+    "name": "奥提斯拉·曼却领理发师",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["拉·曼却领"]
+  },
+  {
+    "id": 120012,
+    "name": "奥提斯黑兽-卯",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黑兽", "鸿园"]
+  },
+  {
+    "id": 120013,
+    "name": "奥提斯T公司3级强制征收人员",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["T公司"]
+  },
+  {
+    "id": 120014,
+    "name": "奥提斯LCA瓦吉特先锋三队队长",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  },
+  {
+    "id": 120015,
+    "name": "奥提斯蜘蛛巢中指父辈",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["中指", "蜘蛛巢"]
+  }
+]

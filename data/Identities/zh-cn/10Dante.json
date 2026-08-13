@@ -1,0 +1,10 @@
+[
+    {
+        "id": 100000,
+        "name": "foo",
+        "rank": 0,
+        "ZTHWA": "bar",
+        "status": "Locked",
+        "tags": []
+    }
+]

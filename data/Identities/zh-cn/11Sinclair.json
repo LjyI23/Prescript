@@ -1,0 +1,130 @@
+[
+  {
+    "id": 110000,
+    "name": "foo",
+    "rank": 0,
+    "ZTHWA": "bar",
+    "status": "Locked",
+    "tags": []
+  },
+  {
+    "id": 110001,
+    "name": "辛克莱LCB罪人",
+    "rank": 1,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  },
+  {
+    "id": 110002,
+    "name": "辛克莱Zwei协会南部6科",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["二协会"]
+  },
+  {
+    "id": 110003,
+    "name": "辛克莱流浪乐队头目",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["流浪乐队"]
+  },
+  {
+    "id": 110004,
+    "name": "辛克莱脑叶公司E.G.O::朱符",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["技术解放联盟"]
+  },
+  {
+    "id": 110005,
+    "name": "辛克莱臼齿修船厂收尾人",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["臼齿修船厂"]
+  },
+  {
+    "id": 110006,
+    "name": "辛克莱Zwei协会西部3科",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["二协会"]
+  },
+  {
+    "id": 110007,
+    "name": "辛克莱剑契组杀手",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["剑契组"]
+  },
+  {
+    "id": 110008,
+    "name": "辛克莱准执柄者",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["N公司"]
+  },
+  {
+    "id": 110009,
+    "name": "辛克莱Cinq协会南部4科科长",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["五协会"]
+  },
+  {
+    "id": 110010,
+    "name": "辛克莱黎明事务所收尾人",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黎明事务所", "瓦尔普吉斯之夜"]
+  },
+  {
+    "id": 110011,
+    "name": "辛克莱Девять协会北部3科",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["九协会"]
+  },
+  {
+    "id": 110012,
+    "name": "辛克莱中指幼弟",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["中指"]
+  },
+  {
+    "id": 110013,
+    "name": "辛克莱拇指东部士兵II",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["拇指"]
+  },
+  {
+    "id": 110014,
+    "name": "辛克莱黑兽-酉",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黑兽", "鸿园"]
+  },
+  {
+    "id": 110015,
+    "name": "辛克莱蜘蛛巢小指子辈",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["小指", "蜘蛛巢"]
+  }
+]

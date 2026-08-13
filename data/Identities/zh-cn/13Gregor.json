@@ -1,0 +1,138 @@
+[
+  {
+    "id": 130000,
+    "name": "foo",
+    "rank": 0,
+    "ZTHWA": "bar",
+    "status": "Locked",
+    "tags": []
+  },
+  {
+    "id": 130001,
+    "name": "格里高尔LCB罪人",
+    "rank": 1,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  },
+  {
+    "id": 130002,
+    "name": "格里高尔六协会南部6科",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["六协会"]
+  },
+  {
+    "id": 130003,
+    "name": "格里高尔良·派帮厨",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["良·派"]
+  },
+  {
+    "id": 130004,
+    "name": "格里高尔玫瑰扳手工坊收尾人",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["玫瑰扳手工坊"]
+  },
+  {
+    "id": 130005,
+    "name": "格里高尔黑云会副会长",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黑云会"]
+  },
+  {
+    "id": 130006,
+    "name": "格里高尔G公司科长代理",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["G公司"]
+  },
+  {
+    "id": 130007,
+    "name": "格里高尔Zwei协会南部4科",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["二协会"]
+  },
+  {
+    "id": 130008,
+    "name": "格里高尔双钩海盗团大副",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["双钩海盗团"]
+  },
+  {
+    "id": 130009,
+    "name": "格里高尔埃德加家族继承人",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["呼啸山庄"]
+  },
+  {
+    "id": 130010,
+    "name": "格里高尔拉·曼却领神父",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["拉·曼却领"]
+  },
+  {
+    "id": 130011,
+    "name": "格里高尔炎拳事务所幸存者",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["炎拳事务所"]
+  },
+  {
+    "id": 130012,
+    "name": "格里高尔黑兽-巳",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黑兽", "鸿园"]
+  },
+  {
+    "id": 130013,
+    "name": "格里高尔夜锥组队长",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["夜锥组", "瓦尔普吉斯之夜"]
+  },
+  {
+    "id": 130014,
+    "name": "格里高尔脑叶公司E.G.O::目灯",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司", "脑叶公司"]
+  },
+  {
+    "id": 130015,
+    "name": "格里高尔LCE E.G.O::AEDD",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司", "脑叶公司"]
+  },
+  {
+    "id": 130016,
+    "name": "格里高尔黎明事务所代表",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黎明事务所", "瓦尔普吉斯之夜"]
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "id": 20000,
+    "name": "foo",
+    "rank": 0,
+    "ZTHWA": "bar",
+    "status": "Locked",
+    "tags": []
+  },
+  {
+    "id": 20001,
+    "name": "浮士德LCB罪人",
+    "rank": 1,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  },
+  {
+    "id": 20002,
+    "name": "浮士德W公司2级清扫人员",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["W公司"]
+  },
+  {
+    "id": 20003,
+    "name": "浮士德脑叶公司幸存者",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["脑叶公司"]
+  },
+  {
+    "id": 20004,
+    "name": "浮士德二协会南部4科",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["二协会"]
+  },
+  {
+    "id": 20005,
+    "name": "浮士德呼啸山庄管家",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["呼啸山庄"]
+  },
+  {
+    "id": 20006,
+    "name": "浮士德N公司执柄者",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["N公司"]
+  },
+  {
+    "id": 20007,
+    "name": "浮士德Seven协会南部4科",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["七协会"]
+  },
+  {
+    "id": 20008,
+    "name": "浮士德脑叶公司E.G.O::悔恨",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["脑叶公司", "瓦尔普吉斯之夜"]
+  },
+  {
+    "id": 20009,
+    "name": "浮士德剑契组杀手",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["剑契组"]
+  },
+  {
+    "id": 20010,
+    "name": "浮士德多裂纹事务所代表",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["多裂纹事务所"]
+  },
+  {
+    "id": 20011,
+    "name": "浮士德LCE E.G.O::红艳煞",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  },
+  {
+    "id": 20012,
+    "name": "浮士德黑兽-卯魁首",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黑兽", "鸿园"]
+  },
+  {
+    "id": 20013,
+    "name": "浮士德四协会东部3科",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["四协会"]
+  },
+  {
+    "id": 20014,
+    "name": "浮士德食指苦行者：【纸条】",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["食指"]
+  },
+  {
+    "id": 20015,
+    "name": "浮士德蜘蛛巢环指子辈",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["环指", "蜘蛛巢"]
+  },
+  {
+    "id": 20016,
+    "name": "浮士德黎明事务所收尾人",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黎明事务所", "瓦尔普吉斯之夜"]
+  }
+]

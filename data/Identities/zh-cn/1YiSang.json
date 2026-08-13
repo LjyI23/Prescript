@@ -1,0 +1,138 @@
+[
+  {
+    "id": 10000,
+    "name": "foo",
+    "rank": 0,
+    "ZTHWA": "bar",
+    "status": "Locked",
+    "tags": []
+  },
+  {
+    "id": 10001,
+    "name": "李箱LCB罪人",
+    "rank": 1,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  },
+  {
+    "id": 10002,
+    "name": "李箱Seven协会南部6科",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["七协会"]
+  },
+  {
+    "id": 10003,
+    "name": "李箱臼齿事务所收尾人",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["臼齿事务所"]
+  },
+  {
+    "id": 10004,
+    "name": "李箱裴廓德号大副",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["裴廓德号"]
+  },
+  {
+    "id": 10005,
+    "name": "李箱Dieci协会南部4科",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["十协会"]
+  },
+  {
+    "id": 10006,
+    "name": "李箱LCE E.G.O::提灯",
+    "rank": 2,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  },
+  {
+    "id": 10007,
+    "name": "李箱剑契组杀手",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["剑契组"]
+  },
+  {
+    "id": 10008,
+    "name": "李箱绽放E.G.O::山茶花",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["技术解放联盟"]
+  },
+  {
+    "id": 10009,
+    "name": "李箱W公司3级清扫人员",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["W公司"]
+  },
+  {
+    "id": 10010,
+    "name": "李箱环指点彩派学徒",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["环指"]
+  },
+  {
+    "id": 10011,
+    "name": "李箱脑叶公司E.G.O::庄严哀悼",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["瓦尔普吉斯之夜"]
+  },
+  {
+    "id": 10012,
+    "name": "李箱六协会南部3科",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["六协会"]
+  },
+  {
+    "id": 10013,
+    "name": "李箱N公司E.G.O::凶弹",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["N公司"]
+  },
+  {
+    "id": 10014,
+    "name": "李箱黑兽-午魁首",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["黑兽"]
+  },
+  {
+    "id": 10015,
+    "name": "李箱蜘蛛巢食指父辈",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["食指", "蜘蛛巢"]
+  },
+  {
+    "id": 10016,
+    "name": "李箱LCE E.G.O::次元撕裂者",
+    "rank": 3,
+    "ZTHWA": "UNKNOWN",
+    "status": "Locked",
+    "tags": ["边狱公司"]
+  }
+]
